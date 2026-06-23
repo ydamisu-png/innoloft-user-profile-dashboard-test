@@ -1,3 +1,5 @@
+﻿# user-profile-dashboard-challenge
+
 # Task
 
 Create a [React](https://reactjs.org) application that provides the features described in this document.
